@@ -87,4 +87,3 @@ print(f"Validated: {passed}/{len(TABLES)}")
 if passed != len(TABLES):
     raise RuntimeError("Metadata validation incomplete. Review failed rows; do not drop existing tables.")
 print("PHASE 4.1 — METADATA DATABASE VALIDATED")
-
